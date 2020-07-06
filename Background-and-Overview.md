@@ -1,4 +1,4 @@
-Restaurant Roulette is an engaging and straightforward approach to solving the classic adage: "what should we eat for (insert meal time) today?".
+Restaurant Roulette is an engaging and straightforward approach to solving the classic adage: _"what should we eat for (insert meal time) today?"_.
 
 The Restaurant Roulette web application allows users to choose from a library of different preference criteria, as well as connect with other invited users in a single shared online session, to create a series of targeted queries on the backend to an integrated Yelp API. After all users submit their individual preference forms, Restaurant Roulette will return a list of potential local food & beverage options that best matches the collective user input. 
 
