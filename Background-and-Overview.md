@@ -1,1 +1,9 @@
-Text here
+Restaurant Roulette is an engaging and straightforward approach to solving the classic adage: "what should we eat for (insert meal time) today?".
+
+The Restaurant Roulette web application allows users to choose from a library of different preference criteria, as well as connect with other invited users in a single shared online session, to create a series of targeted queries on the backend to an integrated Yelp API. After all users submit their individual preference forms, Restaurant Roulette will return a list of potential local food & beverage options that best matches the collective user input. 
+
+Unique to Restaurant Roulette, however, is the process of relating this information back to the users. Rather than presenting an ordered list of options the app will only highlight a single result for users to consider, and also deploy a voting period that will display both positive ("I'm in!") and negative ("I'm out!") anonymous results from individual users. If a majority of users vote against the selected restaurant, then the 'roulette' starts again and another options is presented. Once a majority of users vote in favor of a particular choice the selection period ends and the selected option is added to the RR backend database to avoid repeated options for future 'roulettes' (or to remember for future visits!).
+
+Over time, Restaurant Roulette intends to expose users to new locations and experiences around their city or neighborhood, and alleviate the decision making process that's only amplified by the over-abundance of information available from other more typical online resources.
+
+Restaurant Roulette is built using the MERN stack, covering the following technologies: MongoDB, Express, React, and Node.
