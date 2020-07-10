@@ -1,6 +1,6 @@
 Welcome to the RestaurantRoulette wiki!
 
-* [Live Link](https://rrc-app.herokuapp.com/#/) 
+* [Live Link](https://rrc-app.herokuapp.com/) 
 
 * [Background and Overview ](https://github.com/LeoYulinLi/RestaurantRoulette/wiki/Background-and-Overview)
 
